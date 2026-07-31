@@ -1,7 +1,6 @@
 # RivalRadar 竞品雷达 — Hy3 驱动的多 Agent 竞品分析协作系统
 
-> 腾讯犀牛鸟实战 Issue：**Build a vibe-coded application powered by Hy3**
-> 选题：挑战课题「AI 驱动的竞品分析 Agent 协作系统」
+> 选题：「AI 驱动的竞品分析 Agent 协作系统」
 
 输入一个调研主题，一支由 **4 个 Hy3 Agent** 组成的「数字调研小组」自动开工：
 拆解调研方案 → 并行检索公开信息 → 结构化交叉对比 → 流式撰写竞品分析报告。
@@ -53,7 +52,7 @@
 ## 快速开始
 
 ```bash
-# 1. 配置密钥（犀牛鸟活动发放的 Hy3 API Key）
+# 1. 配置密钥（ Hy3 API Key）
 cp .env.example .env   # 填入 HY3_API_KEY，按需修改 HY3_BASE_URL / HY3_MODEL
 
 # 2. 安装依赖（Python ≥ 3.10）
@@ -90,8 +89,3 @@ competitor-analysis-agent/
 │   └── main.py           # FastAPI：/api/analyze(SSE) / 静态托管
 └── frontend/index.html   # 单页前端（零依赖，原生 JS）
 ```
-
-## 提交说明
-
-- 目标分支：`rhinobird2026`（Tencent-Hunyuan/Hy3）
-- 如以独立仓库提交，将在 PR 中补充本说明与仓库链接。
